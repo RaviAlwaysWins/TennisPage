@@ -1,0 +1,79 @@
+body {
+
+	background-color: lightblue;
+	font-family:"Times New Roman",Times, "serif";
+	
+	font-size: 20px;
+}
+
+h1{
+
+	text-align: center;
+	font-family:  "Arial", "Sans-serif";
+	color: red;
+	background-color: lightgreen;
+	border: 2px double  black;
+}
+h1:hover{
+		background-color: lightseagreen;
+		
+
+}
+
+a:link {
+  color: darkslateblue;
+}
+
+a:visited {
+  color: maroon;
+}
+
+a:hover {
+  color: deeppink;
+}
+
+p{
+	text-align: justify;
+	width: 50%;
+}
+
+p:hover{
+background-color: lightskyblue;
+font-size:  22px;
+}
+
+table{
+	vertical-align: bottom;
+}
+
+th,td{
+	padding: 10px;
+	padding-top: 15px;
+	padding-bottom: 15px;
+
+}
+table.tab1{
+	border-spacing: 1px;
+	align-content: center;
+	align-self: center;
+	width: 80%;
+}
+
+table.tab2{
+	border-collapse: collapse;
+	border-width: 2px;
+	border-color: darkmagenta;
+}
+table.tab1 tr:hover{
+background-color: lightcyan;
+}
+
+table.tab2 tr:hover{
+background-color: lightsalmon;
+}
+
+table.tab2 tr:nth-child(even){background-color: #lightslategray;}
+ol li{
+	width: 15%;
+	background-color: lightgrey;
+}
